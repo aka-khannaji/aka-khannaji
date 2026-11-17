@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="HRMS &amp; AI CRM: Modules in a large design-services portal: leave, comp-off, attendance, overtime, shift rosters, payroll export, payslips and exit settlement, plus an AI-assisted CRM.">
+<title>HRMS &amp; AI CRM: Modules in a large design-services portal: leave, comp-off, attendance, overtime, shift rosters, payroll export, payslips and exit settlement, plus an AI-assisted CRM.</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="599" height="289" rx="14" fill="#f8fafc" stroke="#d5dce6"/>
+<text x="28" y="42" class="mono" font-size="11.5" fill="#566273" letter-spacing="1.2">LARAVEL PLATFORM · CONTRIBUTOR, ~20 DEVS</text>
+<text x="28" y="76" font-size="24" font-weight="700" fill="#0f1722">HRMS &amp; AI CRM</text>
+<text x="28" y="98" class="mono" font-size="12.5" fill="#566273">in production · private repository</text>
+<polyline points="452.0,64.7 476.0,60.7 500.0,57.6 524.0,61.6 548.0,36.0 572.0,64.2" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="452,66 452.0,64.7 476.0,60.7 500.0,57.6 524.0,61.6 548.0,36.0 572.0,64.2 572,66" fill="#1a7f37" fill-opacity="0.12"/>
+<circle cx="572.0" cy="64.2" r="3" fill="#1a7f37"/>
+<text x="572" y="86" text-anchor="end" class="mono" font-size="11.5" fill="#566273">143 commits by me · Jun–Nov</text><text x="28" y="134" font-size="30" font-weight="700" fill="#a85a00">240+</text>
+<text x="28" y="156" font-size="12.5" fill="#566273">models</text><text x="208" y="134" font-size="30" font-weight="700" fill="#a85a00">8</text>
+<text x="208" y="156" font-size="12.5" fill="#566273">HRMS modules</text><text x="388" y="134" font-size="30" font-weight="700" fill="#a85a00">SSO</text>
+<text x="388" y="156" font-size="12.5" fill="#566273">+ data sync</text>
+<text x="28" y="190" font-size="13.5" fill="#0f1722">Modules in a large design-services portal: leave, comp-off,</text><text x="28" y="210" font-size="13.5" fill="#0f1722">attendance, overtime, shift rosters, payroll export, payslips and</text><text x="28" y="230" font-size="13.5" fill="#0f1722">exit settlement, plus an AI-assisted CRM.</text>
+<rect x="28" y="244" width="85" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="70.5" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">Laravel 9</text><rect x="121" y="244" width="57" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="149.5" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">React</text><rect x="186" y="244" width="57" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="214.5" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">MySQL</text><rect x="251" y="244" width="64" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="283" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">OpenAI</text>
+</svg>

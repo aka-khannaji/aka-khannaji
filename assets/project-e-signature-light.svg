@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="E-Signature Service: Standalone e-signature service: OTP-verified signing, sequential signer routing, PDF template builder, approval workflow and a tamper-evident audit log.">
+<title>E-Signature Service: Standalone e-signature service: OTP-verified signing, sequential signer routing, PDF template builder, approval workflow and a tamper-evident audit log.</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="599" height="289" rx="14" fill="#f8fafc" stroke="#d5dce6"/>
+<text x="28" y="42" class="mono" font-size="11.5" fill="#566273" letter-spacing="1.2">SHARED SERVICE · BUILT SOLO</text>
+<text x="28" y="76" font-size="24" font-weight="700" fill="#0f1722">E-Signature Service</text>
+<text x="28" y="98" class="mono" font-size="12.5" fill="#566273">in production · private repository</text>
+<rect x="476" y="30" width="96" height="26" rx="13" fill="none" stroke="#1a7f37"/>
+<text x="524" y="47" text-anchor="middle" font-size="12.5" fill="#1a7f37">Built solo</text><text x="28" y="134" font-size="30" font-weight="700" fill="#a85a00">93</text>
+<text x="28" y="156" font-size="12.5" fill="#566273">endpoints</text><text x="208" y="134" font-size="30" font-weight="700" fill="#a85a00">102</text>
+<text x="208" y="156" font-size="12.5" fill="#566273">pytest tests</text><text x="388" y="134" font-size="22" font-weight="700" fill="#a85a00">SHA-256</text>
+<text x="388" y="156" font-size="12.5" fill="#566273">audit chain</text>
+<text x="28" y="190" font-size="13.5" fill="#0f1722">Standalone e-signature service: OTP-verified signing, sequential</text><text x="28" y="210" font-size="13.5" fill="#0f1722">signer routing, PDF template builder, approval workflow and a</text><text x="28" y="230" font-size="13.5" fill="#0f1722">tamper-evident audit log.</text>
+<rect x="28" y="244" width="71" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="63.5" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">FastAPI</text><rect x="107" y="244" width="78" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="146" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">React 19</text><rect x="193" y="244" width="92" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="239" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">PostgreSQL</text><rect x="293" y="244" width="92" height="26" rx="13" fill="#eaeef3" stroke="#d5dce6"/>
+<text x="339" y="261" text-anchor="middle" font-size="12.5" fill="#0f1722">AWS S3/KMS</text>
+</svg>

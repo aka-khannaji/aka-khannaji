@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="AI grading pipeline: portal, async API, Whisper transcription, LLM grading with failover, HMAC webhook">
+<title>AI grading pipeline: portal, async API, Whisper transcription, LLM grading with failover, HMAC webhook</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .flow { animation: dash 1.2s linear infinite; } @keyframes dash { to { stroke-dashoffset: -12; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="#f8fafc" stroke="#d5dce6"/>
+<text x="32" y="42" font-size="18" font-weight="600" fill="#0f1722">AI Interview Grading Engine</text>
+<text x="32" y="64" font-size="13" fill="#566273">Recorded answer in, rubric-scored JSON out. Async, signed and failure-tolerant.</text><g>
+<rect x="32" y="92" width="128" height="64" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="96" y="120" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">Portal</text>
+<text x="96" y="140" text-anchor="middle" class="mono" font-size="11" fill="#566273">multipart POST</text>
+</g><g>
+<rect x="196" y="92" width="150" height="64" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="271" y="120" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">/v1/evaluations</text>
+<text x="271" y="140" text-anchor="middle" class="mono" font-size="11" fill="#566273">202 Accepted</text>
+</g><g>
+<rect x="382" y="92" width="150" height="64" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="457" y="120" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">Validate + split</text>
+<text x="457" y="140" text-anchor="middle" class="mono" font-size="11" fill="#566273">chunks &gt; 24 MB</text>
+</g><line class="flow" x1="160" y1="124" x2="196" y2="124" stroke="#0b63ce" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M189,119 L196,124 L189,129" fill="none" stroke="#0b63ce" stroke-width="2"/><line class="flow" x1="346" y1="124" x2="382" y2="124" stroke="#0b63ce" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M375,119 L382,124 L375,129" fill="none" stroke="#0b63ce" stroke-width="2"/><g>
+<rect x="576" y="70" width="150" height="44" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="651" y="97" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722"></text>
+
+</g><g>
+<rect x="582" y="92" width="150" height="44" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="657" y="119" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722"></text>
+
+</g><g>
+<rect x="588" y="114" width="150" height="44" rx="10" fill="#f8fafc" stroke="#d5dce6" stroke-width="1"/>
+<text x="663" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">Whisper STT</text>
+<text x="663" y="152" text-anchor="middle" class="mono" font-size="11" fill="#566273">parallel chunks</text>
+</g><text x="657" y="58" text-anchor="middle" class="mono" font-size="11" fill="#566273">Groq Whisper ×N</text><line class="flow" x1="532" y1="124" x2="576" y2="124" stroke="#0b63ce" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M569,119 L576,124 L569,129" fill="none" stroke="#0b63ce" stroke-width="2"/><line class="flow" x1="738" y1="124" x2="776" y2="124" stroke="#0b63ce" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M769,119 L776,124 L769,129" fill="none" stroke="#0b63ce" stroke-width="2"/><rect x="776" y="70" width="196" height="108" rx="10" fill="#eaeef3" stroke="#a85a00" stroke-width="1.5"/>
+<text x="874" y="94" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">LLM rubric grader</text>
+<text x="874" y="112" text-anchor="middle" class="mono" font-size="11" fill="#566273">strict JSON schema</text>
+<rect x="790" y="128" width="50" height="22" rx="11" fill="none" stroke="#a85a00" transform="translate(0 0)"/>
+<text x="815" y="143" text-anchor="middle" class="mono" font-size="10.5" fill="#a85a00">Groq</text><rect x="848" y="128" width="64" height="22" rx="11" fill="none" stroke="#d5dce6" transform="translate(0 0)"/>
+<text x="880" y="143" text-anchor="middle" class="mono" font-size="10.5" fill="#566273">Llama 3.3</text><rect x="906" y="128" width="50" height="22" rx="11" fill="none" stroke="#d5dce6" transform="translate(6 0)"/>
+<text x="937" y="143" text-anchor="middle" class="mono" font-size="10.5" fill="#566273">Ollama</text>
+<text x="874" y="172" text-anchor="middle" class="mono" font-size="10.5" fill="#566273">failover →</text><line class="flow" x1="972" y1="124" x2="1010" y2="124" stroke="#0b63ce" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M1003,119 L1010,124 L1003,129" fill="none" stroke="#0b63ce" stroke-width="2"/><g>
+<rect x="1010" y="92" width="158" height="64" rx="10" fill="#eaeef3" stroke="#a85a00" stroke-width="1.5"/>
+<text x="1089" y="120" text-anchor="middle" font-size="14" font-weight="600" fill="#0f1722">HMAC webhook</text>
+<text x="1089" y="140" text-anchor="middle" class="mono" font-size="11" fill="#566273">signed · retried</text>
+</g><path class="flow" d="M1089,156 V236 H96 V162" fill="none" stroke="#1a7f37" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M91,169 L96,162 L101,169" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<rect x="480" y="222" width="240" height="28" rx="14" fill="#f8fafc" stroke="#1a7f37"/>
+<text x="600" y="241" text-anchor="middle" class="mono" font-size="12" fill="#1a7f37">EvaluationReport · completed | failed</text>
+<circle r="5" fill="#a85a00"><animateMotion dur="5s" repeatCount="indefinite" path="M110,124 H1090 V236 H96 V162"/></circle>
+<text x="32" y="292" font-size="12.5" fill="#566273">Prompt-injection safeguards on transcripts · bearer-token API · Docker image ships ffmpeg · 55 pytest tests</text>
+</svg>
