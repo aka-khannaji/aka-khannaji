@@ -46,17 +46,6 @@ I build production web platforms end to end, from PostgreSQL schemas and FastAPI
 </picture></a>
 </p>
 
-## Real screens
-
-<p>
-<a href="https://aka-khannaji.github.io#hiring"><img src="./assets/screens/hiring-pipeline-board.webp" alt="Hiring platform: pipeline board" width="49%"></a>
-<a href="https://aka-khannaji.github.io#procurement"><img src="./assets/screens/procurement-purchase-order.webp" alt="Procurement platform: GST purchase order" width="49%"></a>
-<a href="https://aka-khannaji.github.io#e-signature"><img src="./assets/screens/e-signature-adopt.webp" alt="E-signature service: signer adopts a signature" width="49%"></a>
-<a href="https://aka-khannaji.github.io#hrms-crm"><img src="./assets/screens/crm-pipeline.webp" alt="AI-assisted CRM: deal pipeline" width="49%"></a>
-</p>
-
-<sub>Captured from local demo instances of each app with fictional people and companies. The portfolio steps through ~100 of them, flow by flow.</sub>
-
 ## Commit history
 
 Most of my work lives in private company repositories, so it doesn't show on this profile's contribution graph. These charts are generated from the local git history of those repos: only dates and counts, no code or commit messages.
