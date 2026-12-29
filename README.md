@@ -7,11 +7,11 @@
 
 <p align="center"><a href="https://aka-khannaji.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:mrsatyamkhanna@gmail.com"><b>mrsatyamkhanna@gmail.com</b></a></p>
 
-I build production web platforms end to end, from PostgreSQL schemas and FastAPI or Laravel services to the Next.js screens people use every day. 4+ years in, currently lead developer on a hiring platform (ATS/HRIS) and a procurement platform, and I built the company's LLM interview-grading service and its e-signature service on my own.
+I build production web platforms end to end, from PostgreSQL schemas and FastAPI or Laravel services to the Next.js screens people use every day. Four years in: about two on Python, 1.5 of them on FastAPI; 1.5 on React and Next.js; four on PHP and Laravel; and two years of Node.js on side projects and local scripts. I lead development on a hiring platform (ATS/HRIS) and a procurement platform, and I built the company's LLM interview-grading service and its e-signature service on my own.
 
 - **Backend:** REST API design, SSO and permission-based RBAC, background jobs, signed webhooks, audit-ready document workflows
 - **Frontend:** Next.js and React apps with 70+ pages, Tailwind design systems, complex multi-step forms
-- **AI:** Whisper transcription, LLM grading against rubrics with model failover, resume scoring with OCR, an OpenAI-assisted CRM in progress
+- **AI:** Whisper transcription and LLM grading against rubrics with model failover, in production for about a year; resume scoring with OCR; an OpenAI-assisted CRM in progress. RAG is exploratory for me so far, not shipped
 
 ## What I'm shipping
 
