@@ -1,11 +1,11 @@
-<a href="https://aka-khannaji.web.app">
+<a href="https://aka-khannaji.github.io">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img alt="Satyam K Khanna, Full Stack Developer: FastAPI, Laravel, Next.js, LLM systems" src="./assets/header-light.svg" width="100%">
 </picture>
 </a>
 
-<p align="center"><a href="https://aka-khannaji.web.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:mrsatyamkhanna@gmail.com"><b>mrsatyamkhanna@gmail.com</b></a></p>
+<p align="center"><a href="https://aka-khannaji.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:mrsatyamkhanna@gmail.com"><b>mrsatyamkhanna@gmail.com</b></a></p>
 
 I build production web platforms end to end, from PostgreSQL schemas and FastAPI or Laravel services to the Next.js screens people use every day. Four years in: about two on Python, 1.5 of them on FastAPI; 1.5 on React and Next.js; four on PHP and Laravel; and two years of Node.js on side projects and local scripts. I lead development on a hiring platform (ATS/HRIS) and a procurement platform, and I built the company's LLM interview-grading service and its e-signature service on my own.
 
@@ -16,31 +16,31 @@ I build production web platforms end to end, from PostgreSQL schemas and FastAPI
 ## What I'm shipping
 
 <p>
-<a href="https://aka-khannaji.web.app#hiring"><picture>
+<a href="https://aka-khannaji.github.io#hiring"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-hiring-dark.svg">
   <img alt="Hiring Platform: Hiring-to-onboarding platform: JWT + SSO auth, permission-based RBAC, OTP e-signature with SHA-256 tamper evidence, PDF/A-3b offer letters, AI resume scoring with OCR." src="./assets/project-hiring-light.svg" width="49%">
 </picture></a>
-<a href="https://aka-khannaji.web.app#procurement"><picture>
+<a href="https://aka-khannaji.github.io#procurement"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-procurement-dark.svg">
   <img alt="Procurement Platform: Purchase-request-to-invoice workflow with nested approval rules, automated PDF quote parsing, GST purchase orders, e-signed vendor NDAs and a hash-chained audit trail." src="./assets/project-procurement-light.svg" width="49%">
 </picture></a>
 </p>
 <p>
-<a href="https://aka-khannaji.web.app#ai-grader"><picture>
+<a href="https://aka-khannaji.github.io#ai-grader"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-ai-grader-dark.svg">
   <img alt="AI Interview Grader: Transcribes recorded interview answers with Whisper and grades them against HR rubrics. Model failover, prompt-injection safeguards, retried webhooks, Docker." src="./assets/project-ai-grader-light.svg" width="49%">
 </picture></a>
-<a href="https://aka-khannaji.web.app#e-signature"><picture>
+<a href="https://aka-khannaji.github.io#e-signature"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-e-signature-dark.svg">
   <img alt="E-Signature Service: Standalone e-signature service: OTP-verified signing, sequential signer routing, PDF template builder, approval workflow and a tamper-evident audit log." src="./assets/project-e-signature-light.svg" width="49%">
 </picture></a>
 </p>
 <p>
-<a href="https://aka-khannaji.web.app#hrms-crm"><picture>
+<a href="https://aka-khannaji.github.io#hrms-crm"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-hrms-crm-dark.svg">
   <img alt="HRMS &amp; AI CRM: Modules in a large design-services portal: leave, comp-off, attendance, overtime, shift rosters, payroll export, payslips and exit settlement, plus an AI-assisted CRM." src="./assets/project-hrms-crm-light.svg" width="49%">
 </picture></a>
-<a href="https://aka-khannaji.web.app#service-desk"><picture>
+<a href="https://aka-khannaji.github.io#service-desk"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-service-desk-dark.svg">
   <img alt="Service Desk: Integration APIs with API-key auth and idempotent ticket and QR visitor-pass creation, plus a Tailwind design system for the ticketing UI." src="./assets/project-service-desk-light.svg" width="49%">
 </picture></a>
