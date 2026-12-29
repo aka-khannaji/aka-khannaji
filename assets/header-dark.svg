@@ -12,7 +12,7 @@
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="#0f1621" stroke="#243042"/>
-<text x="56" y="74" class="mono" font-size="14" fill="#8d9bb0" letter-spacing="1.5">@aka-khannaji · Bilaspur, India</text>
+<text x="56" y="74" class="mono" font-size="14" fill="#8d9bb0" letter-spacing="1.5">@aka-khannaji · Pune, India</text>
 <text x="54" y="134" font-size="54" font-weight="700" fill="#e8edf3" letter-spacing="-1">Satyam K Khanna</text>
 <text x="56" y="174" font-size="21" fill="#8d9bb0">Full Stack Developer <tspan fill="#243042">/</tspan> FastAPI · Laravel · Next.js · <tspan fill="#ffb547">LLM systems</tspan></text>
 <g transform="translate(56 214)">
